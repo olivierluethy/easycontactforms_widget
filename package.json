@@ -27,7 +27,7 @@
     "react",
     "easycontact"
   ],
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "peerDependencies": {
     "react": ">=17",
     "react-dom": ">=17"
