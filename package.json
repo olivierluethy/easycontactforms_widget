@@ -33,7 +33,7 @@
     "react-dom": ">=17"
   },
   "devDependencies": {
-    "tsup": "^8.3.0",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3"
   }
 }
